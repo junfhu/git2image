@@ -1,0 +1,25 @@
+{
+  "name": "ai-video-editor",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.cjs",
+    "dev": "concurrently \"vite --port 5173\" \"nodemon --ignore 'projects/' --ignore 'uploads/' --ignore 'dist/' server.cjs\""
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1",
+    "fs-extra": "^11.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.3.1",
+    "nodemon": "^3.1.0",
+    "concurrently": "^8.2.2"
+  }
+}
